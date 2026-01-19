@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Map Highlight Search",
+  "version": "1.0",
+  "description": "Shows a Google Maps frame when text is highlighted.",
+  "permissions": ["activeTab"],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["style.css"]
+    }
+  ]
+}

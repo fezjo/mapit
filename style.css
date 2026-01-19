@@ -1,0 +1,44 @@
+/* The small button that appears near your cursor */
+#map-search-btn {
+    position: absolute;
+    z-index: 999999;
+    padding: 5px 10px;
+    background: #4285f4;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 12px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+/* The floating container for the map */
+#map-frame-container {
+    position: fixed;
+    top: 50px;
+    right: 20px;
+    width: 400px;
+    height: 450px;
+    z-index: 999999;
+    background: white;
+    border: 1px solid #ccc;
+    box-shadow: -5px 5px 15px rgba(0,0,0,0.3);
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+}
+
+#map-frame-header {
+    padding: 10px;
+    background: #f1f1f1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ddd;
+}
+
+#map-frame-container iframe {
+    width: 100%;
+    flex-grow: 1;
+    border: none;
+}
